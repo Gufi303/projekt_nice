@@ -1,0 +1,6 @@
+Hello <Player>,
+Dr. Omega created evil monsters
+Slick is the only person, who can stop him...
+Guide Slick through Dr. Omegas deadly Traps and help him
+ defeat the monsters.
+Good luck...
